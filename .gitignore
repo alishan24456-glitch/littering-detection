@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output.mp4
+output_events.log
+output_summary.txt
+output_evidence_*.png
+yolov8n.pt
